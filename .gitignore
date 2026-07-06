@@ -3,6 +3,6 @@
 compile_commands.json
 
 # Compile objects
-bin/
+**.so
 **.os
 **.o

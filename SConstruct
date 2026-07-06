@@ -8,8 +8,8 @@ import sys
 # This lets SCons know that we're using godot-cpp, from the godot-cpp folder.
 env = SConscript("godot-cpp/SConstruct")
 
-# Configures the 'src' directory as a source for header files.
-env.Append(CPPPATH=["src/"])
+# Configures the 'include' directory as a source for header files.
+env.Append(CPPPATH=["include/"])
 
 # Collects all .cpp files in the 'src' folder as compile targets.
 sources = Glob("src/*.cpp")
